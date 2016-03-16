@@ -6,4 +6,7 @@
 (http://stackoverflow.com/questions/2559379/how-to-remove-arrow-in-tableview)  
 
 3. How to change the color of a TabBar in Swift? Image as Background in Navigation bar?  
-(http://stackoverflow.com/questions/30553292/how-to-change-the-color-of-a-tabbar-in-swift-image-as-background-in-navigation)
+(http://stackoverflow.com/questions/30553292/how-to-change-the-color-of-a-tabbar-in-swift-image-as-background-in-navigation)  
+
+4. What's the difference between synchronous and asynchronous calls in Objective-C, versus multi-threading?  
+(http://stackoverflow.com/questions/21122842/whats-the-difference-between-synchronous-and-asynchronous-calls-in-objective-c)
