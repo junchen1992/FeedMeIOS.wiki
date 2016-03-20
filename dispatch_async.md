@@ -44,3 +44,6 @@ dispatch_async(dispatch_get_global_queue(QOS_CLASS_USER_INITIATED, 0)) { [unowne
 Note that because our code is now inside a closure, we need to prefix our method calls with self. otherwise Swift complains.
 
 If you want to try the other QoS queues, you could also use QOS_CLASS_USER_INTERACTIVE, QOS_CLASS_UTILITY or QOS_CLASS_BACKGROUND.
+
+# References
+[GCD 101: dispatch_async](https://www.hackingwithswift.com/read/9/3/gcd-101-dispatch_async)
